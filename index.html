@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop Vợt A Hà</title>
+  <style>
+    :root{--brand:#22c55e;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--card:#fff;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    .wrap{max-width:980px;margin:0 auto;padding:0 16px}
+    header{background:#fff;border-bottom:1px solid var(--line)}
+    .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{font-weight:800;text-decoration:none;color:var(--ink)}
+    nav{display:flex;gap:12px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:var(--ink);padding:6px 10px;border-radius:8px}
+    nav a:hover{background:#f3f4f6}
+    .hero{padding:18px 0;text-align:center;background:linear-gradient(135deg,#fff,#ecfdf5);border-bottom:1px solid var(--line)}
+    .hero h1{margin:6px 0 4px;font-size:clamp(22px,4.5vw,34px)}
+    .btn{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700}
+    section{padding:18px 0}
+    h2{margin:0 0 8px;font-size:22px;color:#16a34a}
+    .sub{margin:0 0 12px;color:var(--muted)}
+    .grid{display:grid;gap:12px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+    .thumb{height:120px;border:1px dashed var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px;background:#fff}
+    .title{margin:8px 0 4px;font-weight:700}
+    .price{color:#16a34a;font-weight:800}
+    .promo{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+    footer{border-top:1px solid var(--line);background:#fff;color:var(--muted)}
+    .foot{padding:16px 0;text-align:center}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#">🏸 Shop Vợt A Hà</a>
+      <nav>
+        <a href="#san-pham">Sản phẩm</a>
+        <a href="#uu-dai">Ưu đãi</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <h1>Vợt chất, giá tốt — chơi là thích!</h1>
+      <p class="sub">Cầu lông • Tennis • Bóng bàn — bảo hành chính hãng, căng cước theo yêu cầu.</p>
+      <a class="btn" href="tel:09xxxxxxxx">Gọi đặt nhanh (0333456789)</a>
+    </div>
+  </div>
+
+  <!-- Sản phẩm -->
+  <main class="wrap" id="san-pham">
+    <section>
+      <h2>Sản phẩm nổi bật</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb">🏸</div>
+          <div class="title">Vợt Cầu Lông AERO 700</div>
+          <div class="sub">Nhẹ tay, công thủ toàn diện</div>
+          <div class="price">699.000đ</div>
+          <a class="btn" href="#!">Thêm vào giỏ (demo)</a>
+        </article>
+        <article class="card">
+          <div class="thumb">🎾</div>
+          <div class="title">Vợt Tennis ProStrike 300</div>
+          <div class="sub">Khung cân bằng, dễ kiểm soát</div>
+          <div class="price">1.990.000đ</div>
+          <a class="btn" href="#!">Thêm vào giỏ (demo)</a>
+        </article>
+        <article class="card">
+          <div class="thumb">🏓</div>
+          <div class="title">Vợt Bóng Bàn SpinMax</div>
+          <div class="sub">Độ xoáy cao, kiểm soát tốt</div>
+          <div class="price">349.000đ</div>
+          <a class="btn" href="#!">Thêm vào giỏ (demo)</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ưu đãi -->
+    <section id="uu-dai">
+      <h2>Ưu đãi đang chạy</h2>
+      <div class="promo">
+        🎉 <b>Mua 2 vợt giảm 10%</b> • <b>Miễn phí căng cước lần đầu</b> • <b>Freeship nội thành từ 499k</b>
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="lien-he">
+      <h2>Liên hệ & Cửa hàng</h2>
+      <div class="card" style="display:grid;gap:6px">
+        <div><b>Địa chỉ:</b> Thái Nguyên</div>
+        <div><b>Điện thoại:</b> <a href="tel:09xxxxxxxx">0333456789</a></div>
+        <div><b>Facebook:</b> <a href="#">A Hà</a></div>
+        <div><b>Giờ mở cửa:</b> 8:00 – 21:00 (T2–CN)</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">© 2025 Shop Vợt A Hà — Chuyên vợt & phụ kiện thể thao</div>
+  </footer>
+</body>
+</html>
